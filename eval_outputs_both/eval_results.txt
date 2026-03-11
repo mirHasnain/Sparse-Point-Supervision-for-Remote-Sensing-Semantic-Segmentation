@@ -1,0 +1,55 @@
+EVALUATION RESULTS
+============================================================
+
+Experiment : CE_rate1pct
+Loss       : ce
+Sample rate: 1%
+mIoU       : 0.2579
+Per-class IoU:
+  Background          : 0.4366
+  Building            : 0.2766
+  Road                : 0.0260
+  Water               : 0.3783
+  Barren              : 0.0629
+  Forest              : 0.2825
+  Agriculture         : 0.3423
+
+Experiment : CE_rate5pct
+Loss       : ce
+Sample rate: 5%
+mIoU       : 0.2868
+Per-class IoU:
+  Background          : 0.4519
+  Building            : 0.2903
+  Road                : 0.0620
+  Water               : 0.4283
+  Barren              : 0.1266
+  Forest              : 0.3001
+  Agriculture         : 0.3485
+
+Experiment : Focal_rate1pct
+Loss       : focal
+Sample rate: 1%
+mIoU       : 0.3164
+Per-class IoU:
+  Background          : 0.4347
+  Building            : 0.3824
+  Road                : 0.1920
+  Water               : 0.4545
+  Barren              : 0.1084
+  Forest              : 0.2960
+  Agriculture         : 0.3468
+
+Experiment : Focal_rate5pct
+Loss       : focal
+Sample rate: 5%
+mIoU       : 0.3094
+Per-class IoU:
+  Background          : 0.4497
+  Building            : 0.3449
+  Road                : 0.1349
+  Water               : 0.4082
+  Barren              : 0.1462
+  Forest              : 0.3250
+  Agriculture         : 0.3573
+
